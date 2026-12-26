@@ -6,6 +6,20 @@ I build SQL and Python pipelines and check that the numbers in a dashboard match
 
 [LinkedIn](https://www.linkedin.com/in/omar-ebied-data/) · [Portfolio](https://momr09989-code.github.io/portfolio/) · [Project repositories](https://github.com/momr09989-code?tab=repositories)
 
+**Tools I use**　SQL · Python · Azure SQL Database · SQL Server · SSIS · Power BI
+
+## Databricks accreditation
+
+**Academy Accreditation - Databricks Fundamentals** · Databricks Academy · December 26, 2026
+
+[View certificate](https://momr09989-code.github.io/portfolio/#databricks-fundamentals) · [Verify credential](https://credentials.databricks.com/13c0a87e-dc54-4296-b57d-9da4185031ce)
+
+| Skill | What I learned |
+| --- | --- |
+| **Databricks** | How a lakehouse lets engineers and analysts work with the same underlying data. |
+| **Data Intelligence Platform** | How metadata gives teams context about what a dataset contains and how it’s used. |
+| **Data Management Platforms** | How catalogs, access controls and lineage help teams find trusted data and trace a report back to its source. |
+
 ## Selected data engineering work
 
 ### [Nabd Masr · Traffic and transit on Azure](https://github.com/ahmeddaoud07/nabd-masr-data-platform)
@@ -32,4 +46,4 @@ In a retail ETL project, I combined Excel reference data with store and online s
 
 - [Secure student records](https://github.com/momr09989-code/secure-student-records) — SQL Server access controls and 68 database checks across five user roles.
 - [Satellite telemetry](https://github.com/momr09989-code/space-weather-satellite-analytics) — Aligning time series for solar power forecasting without using future observations.
-- [SurgeScope](https://github.com/momr09989-code/ride-hailing-surge-prediction) — Selecting ride quotes and comparing models with time-ordered validation.
+- [SurgeScope](https://github.com/momr09989-code/ride-hailing-surge-prediction) — I selected 307,408 Lyft quotes for our prediction study after finding that all 385,663 Uber quotes had the same multiplier.
